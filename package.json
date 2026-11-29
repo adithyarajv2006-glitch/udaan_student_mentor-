@@ -1,0 +1,14 @@
+
+{
+  "name": "udaan-student-mentor",
+  "version": "1.0.0",
+  "description": "UDAAN - Personal AI Student Mentor and Career Guidance Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
