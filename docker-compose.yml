@@ -1,0 +1,10 @@
+
+services:
+  udaan:
+    image: nginx:alpine
+    container_name: udaan-app
+    ports:
+      - "3000:80"
+    volumes:
+      - ./:/usr/share/nginx/html:ro
+    restart: unless-stopped
