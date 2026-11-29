@@ -1,0 +1,65 @@
+
+# UDAAN - Your Personal AI Student Mentor
+
+## About the Project
+UDAAN is a student support and career development platform designed to help students overcome stress, anxiety, embarrassment, lack of confidence and career confusion.
+
+Our mission is to help every student discover their potential and grow with confidence.
+
+## Problem Statement
+Many students experience:
+- Academic pressure and stress
+- Fear of embarrassment
+- Lack of motivation
+- Career confusion
+- Low confidence
+- Difficulty setting goals
+
+Students often do not know where to seek guidance.
+
+## Our Solution
+UDAAN provides a personal student mentoring experience through:
+
+1. Student mood check-in
+2. Personal mentor chat
+3. Daily motivation
+4. Daily goal tracking
+5. Career interest exploration
+6. Voice input and spoken responses
+
+## Target Users
+- College students
+- School students
+- Fresh graduates
+- Students exploring career options
+
+## Technology
+- HTML
+- CSS
+- JavaScript
+- Browser Speech Recognition
+- Browser Speech Synthesis
+- Docker
+- Nginx
+
+## How to Run
+
+Run this command:
+
+docker compose up -d
+
+Open:
+
+http://localhost:3000
+
+## Future Improvements
+- Real AI-powered mentoring
+- Personalized career recommendations
+- Student progress dashboard
+- Voice-first AI conversations
+- Personalized learning plans
+
+## Our Vision
+Every student deserves guidance, confidence and an opportunity to succeed.
+
+UDAAN - Believe in Yourself. Keep Growing.
