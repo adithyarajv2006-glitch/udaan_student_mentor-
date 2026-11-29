@@ -1,0 +1,38 @@
+
+function getReply(message) {
+    let text = message.toLowerCase();
+
+    if (text.includes("hello") || text.includes("hi")) {
+        return "Hello! Welcome to your personal student guidance assistant. How are you feeling today?";
+    }
+
+    if (text.includes("stress") || text.includes("pressure")) {
+        return "I understand that you are feeling stressed. Take a deep breath. Break your work into smaller tasks and focus on one thing at a time. You can do this!";
+    }
+
+    if (text.includes("anxiety") || text.includes("nervous")) {
+        return "It's okay to feel anxious sometimes. Take a slow breath, give yourself time, and remember that you don't have to solve everything today.";
+    }
+
+    if (text.includes("motivation") || text.includes("lazy")) {
+        return "Remember, success doesn't happen in one day. Start with one small step today. Consistency is more powerful than perfection!";
+    }
+
+    if (text.includes("career") || text.includes("future")) {
+        return "Your career journey starts with understanding your interests and strengths. Explore different fields, learn new skills and set small goals.";
+    }
+
+    if (text.includes("study") || text.includes("exam")) {
+        return "Create a simple study timetable. Study for 25 minutes, take a 5-minute break, and revise what you learned. Avoid comparing your progress with others.";
+    }
+
+    if (text.includes("confidence") || text.includes("fear")) {
+        return "Believe in yourself. You don't need to be perfect to begin. Every small achievement builds confidence.";
+    }
+
+    if (text.includes("sad") || text.includes("lonely")) {
+        return "I'm sorry you're feeling this way. You deserve support. Consider talking to someone you trust. You don't have to face everything alone.";
+    }
+
+    return "I'm here to support you. Tell me more about what you're experiencing, and we can work through it step by step.";
+}
