@@ -183,17 +183,25 @@ function getReply(message){
  return "Thank you for sharing your thoughts. Let's understand this together. What is one small step that might make your situation a little better today?";
 }
 
-function sendMessage(){
- let input=document.getElementById("userInput");
- let message=input.value.trim();
- if(!message)return;
 
- addMessage(message,"user");
- input.value="";
+function sendMessage() {
+    let input = document.getElementById("userInput");
+    let message = input.value.trim();
 
- lastReply=getReply(message);
- setTimeout(()=>addMessage(lastReply,"bot"),300);
+    if (message === "") {
+        return;
+    }
+
+    addMessage(message, "user");
+    input.value = "";
+
+    lastReply = getReply(message);
+
+    setTimeout(function() {
+        addMessage(lastReply, "bot");
+    }, 500);
 }
+
 
 document.getElementById("userInput").addEventListener("keydown",function(e){
  if(e.key==="Enter")sendMessage();
